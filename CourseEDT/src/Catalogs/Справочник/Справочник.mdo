@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="430d8791-66d1-4b90-a131-f368680ad52d">
+  <producedTypes>
+    <objectType typeId="1f32e356-4b6d-47ac-a924-2754f85f2bb4" valueTypeId="b843ca26-6eb1-44ac-a9ba-714f8b4952a9"/>
+    <refType typeId="88cbb2ee-2ff1-44b2-a1b3-e50db55685b8" valueTypeId="581b3724-37ee-44b9-b2ec-b70956a06f59"/>
+    <selectionType typeId="784f0d1e-41cb-4e4c-a17f-34de934915c0" valueTypeId="afbb84b3-f90b-43fd-a650-d5f83d5c81b5"/>
+    <listType typeId="11cacce3-4ce9-4994-b343-509e120fe82b" valueTypeId="f9f95132-4b0b-4aa0-ac35-93ef426eb3fc"/>
+    <managerType typeId="d1808acf-ad29-4f8d-9c1b-cfa71ea16f83" valueTypeId="b239f61b-0f77-4473-aedb-d4df09f5291a"/>
+  </producedTypes>
+  <name>Справочник</name>
+  <synonym>
+    <key>ru</key>
+    <value>Справочник</value>
+  </synonym>
+  <comment>Тестовый справочник EDT</comment>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Справочник.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Справочник.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Элемент</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Список элементов</value>
+  </listPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="5eb8af8f-41e7-465a-aadd-6e201271c873">
+    <name>Реквизит</name>
+    <synonym>
+      <key>ru</key>
+      <value>Реквизит</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>10</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>
