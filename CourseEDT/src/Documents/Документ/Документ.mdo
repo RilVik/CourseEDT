@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<mdclass:Document xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c37309ab-b02c-40b4-8a27-a1b8809d069d">
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c37309ab-b02c-40b4-8a27-a1b8809d069d">
   <producedTypes>
     <objectType typeId="f04a803f-539d-470d-9d96-69672f53762b" valueTypeId="f664da57-3045-46ff-8c87-ca68a458bc2a"/>
     <refType typeId="ed11d60b-cc2b-4b5c-805d-34c4408e8bc0" valueTypeId="d62f4664-df20-40c4-b791-8e6a33a6a0bb"/>
@@ -34,4 +34,22 @@
   <autonumbering>true</autonumbering>
   <postInPrivilegedMode>true</postInPrivilegedMode>
   <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="825ef08e-f529-4e02-a0c8-afb4e6a30e0f">
+    <name>Реквизит</name>
+    <synonym>
+      <key>ru</key>
+      <value>Реквизит</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>10</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
 </mdclass:Document>
